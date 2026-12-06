@@ -18,7 +18,7 @@ use traq_ws_bot::{
 };
 
 /// 1メッセージに対してBOTが押すスタンプの種類の上限（連打・スパム防止）
-const MAX_STAMPS_PER_MESSAGE: usize = 10;
+const MAX_STAMPS_PER_MESSAGE: usize = 20;
 
 /// 全イベントハンドラーで共有するリソース（Send + Sync + 'static）
 struct AppState {
