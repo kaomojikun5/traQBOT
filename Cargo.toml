@@ -1,0 +1,10 @@
+[package]
+name = "traq-bot"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+traq-ws-bot = { version = "0.1", features = ["openapi"] }
+tokio = { version = "1", features = ["full"] }
+dotenvy = "0.15"
+regex = "1"
